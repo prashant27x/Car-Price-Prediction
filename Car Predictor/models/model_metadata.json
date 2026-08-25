@@ -1,0 +1,121 @@
+{
+    "best_model": "Gradient Boosting Regressor",
+    "best_r2": 0.9671,
+    "models_benchmarking": {
+        "Linear Regression": {
+            "r2": 0.7421,
+            "mae": 161864.21,
+            "rmse": 307899.52,
+            "cv_r2_mean": 0.7127,
+            "cv_r2_std": 0.0371
+        },
+        "Random Forest Regressor": {
+            "r2": 0.9496,
+            "mae": 57230.31,
+            "rmse": 136157.17,
+            "cv_r2_mean": 0.951,
+            "cv_r2_std": 0.0116
+        },
+        "Gradient Boosting Regressor": {
+            "r2": 0.9671,
+            "mae": 41602.74,
+            "rmse": 110025.31,
+            "cv_r2_mean": 0.9752,
+            "cv_r2_std": 0.0076
+        },
+        "Extra Trees Regressor": {
+            "r2": 0.9575,
+            "mae": 50933.62,
+            "rmse": 124989.6,
+            "cv_r2_mean": 0.9587,
+            "cv_r2_std": 0.0069
+        }
+    },
+    "top_feature_importances": [
+        {
+            "Feature": "Ex_Showroom_Price",
+            "Importance": 0.4570998030631005
+        },
+        {
+            "Feature": "Year",
+            "Importance": 0.2606895096461449
+        },
+        {
+            "Feature": "Age",
+            "Importance": 0.16228900547532407
+        },
+        {
+            "Feature": "Kilometers_Driven",
+            "Importance": 0.03805031130156441
+        },
+        {
+            "Feature": "Power_BHP",
+            "Importance": 0.032382029519235224
+        },
+        {
+            "Feature": "Engine_CC",
+            "Importance": 0.012046865904950679
+        },
+        {
+            "Feature": "power_to_engine",
+            "Importance": 0.00793748533709321
+        },
+        {
+            "Feature": "Owners",
+            "Importance": 0.00661971207067148
+        },
+        {
+            "Feature": "Accident_History_Major Accident",
+            "Importance": 0.004497870079897018
+        },
+        {
+            "Feature": "Accident_History_Unknown",
+            "Importance": 0.0033903425865864753
+        },
+        {
+            "Feature": "Service_History_Authorized Dealer",
+            "Importance": 0.0018719286114362267
+        },
+        {
+            "Feature": "Mileage_kmpl",
+            "Importance": 0.0018652930137196563
+        },
+        {
+            "Feature": "State_Gujarat",
+            "Importance": 0.0015573833108493303
+        },
+        {
+            "Feature": "Service_History_Unknown",
+            "Importance": 0.0012590508741006316
+        },
+        {
+            "Feature": "km_per_year",
+            "Importance": 0.0012258835319562712
+        }
+    ],
+    "total_samples": 2600,
+    "train_samples": 2080,
+    "test_samples": 520,
+    "features_used": [
+        "Brand",
+        "Model",
+        "Fuel_Type",
+        "Transmission",
+        "Body_Type",
+        "Variant",
+        "Service_History",
+        "Accident_History",
+        "Sunroof",
+        "State",
+        "Year",
+        "Kilometers_Driven",
+        "Owners",
+        "Mileage_kmpl",
+        "Engine_CC",
+        "Power_BHP",
+        "Seating_Capacity",
+        "Safety_Rating",
+        "Airbags",
+        "Ex_Showroom_Price"
+    ]
+}
